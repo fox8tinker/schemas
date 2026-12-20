@@ -1,0 +1,8 @@
+# fox8tinker/schemas
+.env.*.local
+*.log
+.pytest_cache/
+.idea/
+.env.local
+lazy-lock.json
+.DS_Store
